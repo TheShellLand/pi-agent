@@ -3,7 +3,7 @@ FROM pi-agent:latest
 # ansible
 RUN apt update && \
     apt install -y build-essential && \
-	#
+	rm -rf /antsable && \
 	git clone https://github.com/TheShellLand/antsable /antsable && \
     cd /antsable && \
     bash install-ansible.sh && \
