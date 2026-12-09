@@ -48,6 +48,7 @@ cp -v ../settings.json "$HOME/.pi/agent/settings.json"
 mkdir -p $HOME/.pi/agent/bin
 cp -v ../install/bin/* $HOME/.pi/agent/bin/
 
+# fix permissions
 
 # install pi extensions
 bash pi-extensions.sh
