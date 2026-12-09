@@ -1,3 +1,0 @@
-feat(entrypoint): execute local update script
-
-Added a call to install/local-update.sh in entrypoint.sh to automate environment setup on first launch before the pi command executes.
