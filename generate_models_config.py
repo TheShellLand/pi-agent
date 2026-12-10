@@ -52,10 +52,10 @@ def write_models_config(config):
 
 def main():
     models = [
+        model_template(name='gemma4:12b', contextWindow=20480, maxTokens=16374,
+                       input=['text', 'image']),
         model_template(name='igorls/gemma-4-12B-it-heretic-GGUF',
                        contextWindow=20480, maxTokens=16374,
-                       input=['text', 'image']),
-        model_template(name='gemma4:12b', contextWindow=20480, maxTokens=16374,
                        input=['text', 'image']),
     ]
 

@@ -6,7 +6,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -23,7 +23,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
@@ -47,7 +47,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -64,7 +64,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
@@ -88,7 +88,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -105,7 +105,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
@@ -129,7 +129,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -146,7 +146,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
@@ -170,7 +170,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -187,7 +187,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
@@ -211,7 +211,7 @@
       "apiKey": "ollama",
       "models": [
         {
-          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
+          "id": "gemma4:12b",
           "input": [
             "text",
             "image"
@@ -228,7 +228,7 @@
           "maxTokens": 16374
         },
         {
-          "id": "gemma4:12b",
+          "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
             "image"
