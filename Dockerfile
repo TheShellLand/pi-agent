@@ -13,7 +13,7 @@ ENV PATH="/root/.pi/agent/bin:$PATH"
 WORKDIR /
 
 # install pi
-COPY install /install
+COPY . /pi-agent
 COPY models.json /root/.pi/agent/models.json
 COPY settings.json /root/.pi/agent/settings.json
 #COPY auth.json /root/.pi/agent/models.json
@@ -28,7 +28,7 @@ RUN apt update && \
 	#
 	pi update && \
     pi update --extensions && \
-    bash /install/pi-extensions.sh && \
+    bash /pi-agent/install/pi-extensions.sh && \
 	#
 	git clone https://github.com/TheShellLand/SKILLS.git && \
 	cd SKILLS && \
