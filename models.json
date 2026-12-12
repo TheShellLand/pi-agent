@@ -6,6 +6,23 @@
       "apiKey": "ollama",
       "models": [
         {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
+        {
           "id": "gemma4:12b",
           "input": [
             "text",
@@ -46,6 +63,23 @@
       "api": "openai-completions",
       "apiKey": "ollama",
       "models": [
+        {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
         {
           "id": "gemma4:12b",
           "input": [
@@ -88,6 +122,23 @@
       "apiKey": "ollama",
       "models": [
         {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
+        {
           "id": "gemma4:12b",
           "input": [
             "text",
@@ -128,6 +179,23 @@
       "api": "openai-completions",
       "apiKey": "ollama",
       "models": [
+        {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
         {
           "id": "gemma4:12b",
           "input": [
@@ -170,6 +238,23 @@
       "apiKey": "ollama",
       "models": [
         {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
+        {
           "id": "gemma4:12b",
           "input": [
             "text",
@@ -210,6 +295,23 @@
       "api": "openai-completions",
       "apiKey": "ollama",
       "models": [
+        {
+          "id": "gemma4:26b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
+            "high": "high"
+          },
+          "contextWindow": 20480,
+          "maxTokens": 16374
+        },
         {
           "id": "gemma4:12b",
           "input": [
