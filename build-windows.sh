@@ -14,6 +14,7 @@ bash install/install-docker.sh
 python generate_models_config.py || python3 generate_models_config.py
 
 docker build --no-cache "$@" -t $image:latest -f Dockerfile .
+#bash build-all.sh
 
 docker builder prune -fa
 docker images | grep $image
