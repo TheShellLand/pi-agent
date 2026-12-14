@@ -6,7 +6,9 @@ call pi -v
 
 :: generate models.json (it is in project root, which is .. from install/)
 set "ROOT=%~dp0.."
-call python3 "%ROOT%\generate_models_config.py"
+pushd "%ROOT%"
+call python3 "generate_models_config.py"
+popd
 
 :: copy configuration files (they are also at project root)
 if not exist "%USERPROFILE%\.pi\agent" call mkdir "%USERPROFILE%\.pi\agent"
