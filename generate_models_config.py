@@ -16,26 +16,24 @@ def model_template(
         input=['text', 'image', 'audio', 'video'],
         reasoning=True,
         contextWindow=20480,
-        maxTokens=16374,
+        maxTokens=None,
 ):
-    if reasoning:
-        return dict(
-            id=name,
-            input=input,
-            reasoning=reasoning,
-            thinkingLevelMap=dict(off='off', minimal='minimal', low='low',
-                                  medium='medium', high='high'),
-            contextWindow=contextWindow,
-            maxTokens=maxTokens,
-        )
 
-    return dict(
+    model = dict(
         id=name,
         input=input,
-        reasoning=reasoning,
+        thinkingLevelMap=dict(off='off', minimal='minimal', low='low',
+                              medium='medium', high='high'),
         contextWindow=contextWindow,
-        maxTokens=maxTokens,
     )
+
+    if reasoning:
+        model['reasoning'] = reasoning
+
+    if maxTokens is not None:
+        model['maxTokens'] = maxTokens
+
+    return model
 
 
 def build_models_config(providers):
@@ -52,13 +50,10 @@ def write_models_config(config):
 
 def main():
     models = [
-        model_template(name='gemma4:12b', contextWindow=20480, maxTokens=16374,
+        model_template(name='gemma4:12b', contextWindow=20480, input=['text', 'image']),
+        model_template(name='igorls/gemma-4-12B-it-heretic-GGUF', contextWindow=20480, 
                        input=['text', 'image']),
-        model_template(name='igorls/gemma-4-12B-it-heretic-GGUF',
-                       contextWindow=20480, maxTokens=16374,
-                       input=['text', 'image']),
-        model_template(name='gemma4:26b', contextWindow=20480, maxTokens=16374,
-                       input=['text', 'image']),
+        model_template(name='gemma4:26b', contextWindow=20480, input=['text', 'image']),
     ]
 
     providers = (
