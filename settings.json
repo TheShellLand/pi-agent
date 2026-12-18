@@ -5,5 +5,10 @@
 	"telemetry": false,
 	"checkUpdates": false,
 	"anonymousMetrics": false,
-	"fullscreenCopyOnSelect": false
+	"fullscreenCopyOnSelect": false,
+    "compaction": {
+        "enabled": true,
+        "reserveTokens": 4096,
+        "keepRecentTokens": 6000
+    }
 }

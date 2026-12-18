@@ -15,8 +15,8 @@ def model_template(
         name,
         input=['text', 'image', 'audio', 'video'],
         reasoning=True,
-        contextWindow=20480,
-        maxTokens=None,
+        contextWindow=20000,
+        maxTokens=4000,
 ):
 
     model = dict(
@@ -50,10 +50,9 @@ def write_models_config(config):
 
 def main():
     models = [
-        model_template(name='gemma4:12b', contextWindow=20480, input=['text', 'image']),
-        model_template(name='igorls/gemma-4-12B-it-heretic-GGUF', contextWindow=20480, 
-                       input=['text', 'image']),
-        model_template(name='gemma4:26b', contextWindow=20480, input=['text', 'image']),
+        model_template(name='gemma4:12b', input=['text', 'image']),
+        model_template(name='igorls/gemma-4-12B-it-heretic-GGUF', input=['text', 'image']),
+        model_template(name='gemma4:26b', input=['text', 'image']),
     ]
 
     providers = (
