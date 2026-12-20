@@ -40,7 +40,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ env.IMAGE_NAME_BASE }}:latest
+            ${{ env.REGISTRY }}/theshellland/${{ env.IMAGE_NAME_BASE }}:latest
 
   build-sqlite3-vector:
     needs: build-base
@@ -72,7 +72,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ env.IMAGE_NAME_BASE }}:latest
+            ${{ env.REGISTRY }}/theshellland/${{ env.IMAGE_NAME_BASE }}:latest
 
   build-python:
     needs: build-sqlite3-vector
@@ -104,7 +104,7 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ env.IMAGE_NAME_BASE }}:latest
+            ${{ env.REGISTRY }}/theshellland/${{ env.IMAGE_NAME_BASE }}:latest
 
   build-antsable:
     needs: build-python
@@ -136,4 +136,4 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/${{ env.IMAGE_NAME_BASE }}:latest
+            ${{ env.REGISTRY }}/theshellland/${{ env.IMAGE_NAME_BASE }}:latest
