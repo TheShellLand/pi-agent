@@ -8,7 +8,7 @@
 	"fullscreenCopyOnSelect": false,
     "compaction": {
         "enabled": true,
-        "reserveTokens": 4096,
-        "keepRecentTokens": 6000
+        "reserveTokens": 8192,
+        "keepRecentTokens": 4000 
     }
 }
