@@ -15,6 +15,5 @@ docker run --rm -it \
   --shm-size=2g \
   -v //var/run/docker.sock:/var/run/docker.sock \
   -v "$image-ssh:/root/.ssh" \
-  -v "$image-memory:/AGENT_MEMORY" \
   -v "$mount:/root/brain:ro" \
-  $image "$@"
+  $image "AGENTS.md $@"
