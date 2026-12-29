@@ -18,4 +18,4 @@ docker run --rm -it \
   -v //var/run/docker.sock:/var/run/docker.sock \
   -v "$image-ssh:/root/.ssh" \
   -v "$mount:/root/brain" \
-  $image "AGENTS.md $@"
+  $image "boot up $@"
