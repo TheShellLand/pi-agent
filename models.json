@@ -20,7 +20,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -37,7 +37,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -54,7 +54,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     },
@@ -78,7 +78,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -95,7 +95,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -112,7 +112,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     },
@@ -136,7 +136,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -153,7 +153,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -170,7 +170,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     },
@@ -194,7 +194,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -211,7 +211,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -228,7 +228,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     },
@@ -252,7 +252,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -269,7 +269,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -286,7 +286,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     },
@@ -310,7 +310,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
@@ -327,7 +327,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         },
         {
           "id": "gemma4:26b",
@@ -344,7 +344,7 @@
           },
           "contextWindow": 20000,
           "reasoning": true,
-          "maxTokens": 4000
+          "maxTokens": 20000
         }
       ]
     }
