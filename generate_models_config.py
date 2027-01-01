@@ -16,7 +16,7 @@ def model_template(
         input=['text', 'image', 'audio', 'video'],
         reasoning=True,
         contextWindow=20000,
-        maxTokens=4000,
+        maxTokens=20000,
 ):
 
     model = dict(
