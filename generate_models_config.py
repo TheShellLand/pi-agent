@@ -17,13 +17,14 @@ def model_template(
         reasoning=True,
         contextWindow=20000,
         maxTokens=20000,
+        thinkingLevelMap=dict(off='off', minimal='minimal', low='low',
+                               medium='medium', high='high'),
 ):
 
     model = dict(
         id=name,
         input=input,
-        thinkingLevelMap=dict(off='off', minimal='minimal', low='low',
-                              medium='medium', high='high'),
+        thinkingLevelMap=thinkingLevelMap,
         contextWindow=contextWindow,
     )
 
@@ -51,6 +52,14 @@ def write_models_config(config):
 def main():
     models = [
         model_template(name='gemma4:12b', input=['text', 'image']),
+        model_template(name='qwen4:35b-a3b', input=['text', 'image'], thinkingLevelMap={
+            'false': 'off',
+            'low': 'low',
+            'medium': 'high',
+            'high': 'high',
+            'xhigh': 'xhigh',
+            'max': 'xhigh'
+        }),
         model_template(name='igorls/gemma-4-12B-it-heretic-GGUF', input=['text', 'image']),
         model_template(name='gemma4:26b', input=['text', 'image']),
     ]

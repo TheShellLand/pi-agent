@@ -23,6 +23,24 @@
           "maxTokens": 20000
         },
         {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
@@ -75,6 +93,24 @@
             "low": "low",
             "medium": "medium",
             "high": "high"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
           },
           "contextWindow": 20000,
           "reasoning": true,
@@ -139,6 +175,24 @@
           "maxTokens": 20000
         },
         {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
@@ -191,6 +245,24 @@
             "low": "low",
             "medium": "medium",
             "high": "high"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
           },
           "contextWindow": 20000,
           "reasoning": true,
@@ -255,6 +327,24 @@
           "maxTokens": 20000
         },
         {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
           "id": "igorls/gemma-4-12B-it-heretic-GGUF",
           "input": [
             "text",
@@ -307,6 +397,24 @@
             "low": "low",
             "medium": "medium",
             "high": "high"
+          },
+          "contextWindow": 20000,
+          "reasoning": true,
+          "maxTokens": 20000
+        },
+        {
+          "id": "qwen4:35b-a3b",
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "false": "off",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
           },
           "contextWindow": 20000,
           "reasoning": true,
